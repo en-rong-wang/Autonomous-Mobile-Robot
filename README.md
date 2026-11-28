@@ -5,10 +5,10 @@ Developed a ROS 2-based autonomous mobile robot integrating LiDAR-based mapping,
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="lidar_map.jpg" width="300">
+      <img src="Map.jpg" width="300">
     </td>
     <td align="center" width="50%">
-      <img src="costmap.jpg" width="300">
+      <img src="Particle_filter.jpg" width="300">
     </td>
   </tr>
   <tr>
