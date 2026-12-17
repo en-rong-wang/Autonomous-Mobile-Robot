@@ -28,7 +28,11 @@ Developed a ROS 2-based autonomous mobile robot integrating LiDAR-based mapping,
 
 <p>The following demo shows the process of building a 2D occupancy grid map of the basement using LiDAR and GMapping SLAM.</p>
 
-https://github.com/user-attachments/assets/8539b31c-bf0d-4a4e-a11b-31c6925fc06b
+
+
+https://github.com/user-attachments/assets/c9fc769d-382e-4c30-b869-0003f41e5383
+
+
 
 
 
@@ -39,11 +43,12 @@ A mobile robot navigates a LiDAR-mapped basement using ROS 2 Nav2, with A* for g
 <table>
   <tr>
     <td width="50%" valign="top">
-      <video src="https://github.com/user-attachments/assets/cadb2c05-b4f2-4bb0-a8b7-2627e3a33cd1
+      <video src="https://github.com/user-attachments/assets/946bba57-4042-483a-81fb-4591f0a7b445
 " controls width="100%"></video>
     </td>
     <td width="50%" valign="top">
-      <video src="https://github.com/user-attachments/assets/01593e59-d68c-4175-b6b7-8cb63f1a8b80" controls width="100%"></video>
+      <video src="https://github.com/user-attachments/assets/81280959-ff25-4b81-be49-00179cfab704
+" controls width="100%"></video>
     </td>
   </tr>
 </table>
@@ -83,7 +88,10 @@ Developed an onboard tennis ball tracking system for a mobile robot using an Int
 
 
 
-https://github.com/user-attachments/assets/629337b3-fdf8-486e-9139-cabb3447a99d
+
+
+https://github.com/user-attachments/assets/def46f1a-0d36-4285-ab0a-c6615a01f093
+
 
 
 
